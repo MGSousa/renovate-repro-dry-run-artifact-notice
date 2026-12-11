@@ -1,0 +1,20 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "postUpdateOptions": [
+    "gomodTidy"
+  ],
+  "rebaseWhen": "behind-base-branch",
+  "prCreation": "approval",
+  "packageRules": [
+    {
+      "description": "Keep the run focused on the aws-sdk-go-v2 monorepo group",
+      "matchDepNames": [
+        "go"
+      ],
+      "enabled": false
+    }
+  ]
+}
